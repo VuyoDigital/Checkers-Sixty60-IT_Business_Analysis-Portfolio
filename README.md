@@ -81,7 +81,7 @@ Connects all systems to automate workflows and improve efficiency.
 
 ## 📂 Project File
 
-📄 [View Full Project Document](./Checkers_Sixty60_Business_Analysis.pdf)
+📄 📄 [View Full Project Document](./Checkers Sixty60_IT_Business_Analysis_Portfolio (2).pdf)
 
 ---
 
